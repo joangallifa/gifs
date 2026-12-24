@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Nadalenca</title>
+    <style>
+        /* Estils generals i ambientació nadalenca */
+        body {
+            background: linear-gradient(135deg, #0b3c5d, #1d2731);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Efectes de neu decoratius */
+        body::before {
+            content: '❄ ❅ ❆ ❄ ❅ ❆ ❄ ❅ ❆ ❄ ❅ ❆ ❄ ❅ ❆ ❄ ❅ ❆';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            font-size: 1.5rem;
+            color: rgba(255, 255, 255, 0.2);
+            text-align: center;
+            pointer-events: none;
+            white-space: nowrap;
+            animation: fall 10s linear infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-20px); }
+            100% { transform: translateY(100vh); }
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #ff4a4a;
+            text-shadow: 0 0 10px rgba(255, 74, 74, 0.5), 0 0 20px #ffffff;
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #a8e6cf;
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        /* Contenidor de la galeria de GIFs */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            max-width: 1000px;
+            z-index: 10;
+        }
+
+        .gif-card {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #ff4a4a;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            backdrop-filter: blur(4px);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            width: 280px;
+        }
+
+        .gif-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px 0 rgba(255, 74, 74, 0.4);
+        }
+
+        .gif-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 1px solid #a8e6cf;
+        }
+
+        .gif-title {
+            margin-top: 12px;
+            font-weight: bold;
+            color: #ffd3b6;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #ffffff;
+            font-size: 0.9rem;
+            text-align: center;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🎄 Bon Nadal! 🎅</h1>
+        <div class="subtitle">La nostra selecció de GIFs nadalencs</div>
+    </header>
+
+    <main class="gallery">
+        <!-- Primer GIF (g2.gif) -->
+        <div class="gif-card">
+            <img src="g2.gif" alt="GIF animat nadalenc 1">
+            <div class="gif-title">Animació 1</div>
+        </div>
+
+        <!-- Segon GIF (g2.gif) -->
+        <div class="gif-card">
+            <img src="g2.gif" alt="GIF animat nadalenc 2">
+            <div class="gif-title">Animació 2</div>
+        </div>
+
+        <!-- Tercer GIF (g3.gif) -->
+        <div class="gif-card">
+            <img src="g3.gif" alt="GIF animat nadalenc 3">
+            <div class="gif-title">Animació 3</div>
+        </div>
+    </main>
+
+    <footer>
+        <p>✨ Que passis unes bones festes i un pròsper any nou! ✨</p>
+    </footer>
+
+</body>
+</html>
